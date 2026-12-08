@@ -1,6 +1,8 @@
-# Better Cooking — playtest qualification inventory (authoring only)
+# Better Cooking — historical pass-through cohort (authoring only)
 
-**Status: not executed by this document; no Cooking gameplay qualification.** The current pack's documented allowance is an *incomplete* `better-cooking-0.1.0.jar` that loads in pass-through mode: its unqualified bundled culinary catalogue must not enable replacement food, consumption, preparation, drinks or crop gameplay. The separate pack recipe-only policy (`kubejs/config/cooking_recipes.json`, `84_cooking_recipes.js`) is the active, narrower recipe-migration boundary; it does not qualify the dormant culinary policy. See `better-content-modpack/docs/implementation.md` §§ initial release flow and recipe-only Cooking policy, and `docs/design.md` §§ coherent cooking and deferred preservation. Source code and authored tests are not evidence that a capability shipped in the selected pack pair.
+Better Cooking is retired from the active pack. See [retirement and replacement owners](retirement.md); do not install its JAR with those owners. The acquisition and verification procedures below describe the earlier cohort, not current release gates.
+
+**Status: not executed by this document; no Cooking gameplay qualification.** That cohort allowed an *incomplete* `better-cooking-0.1.0.jar` that loads in pass-through mode: its unqualified bundled culinary catalogue must not enable replacement food, consumption, preparation, drinks or crop gameplay. The separate pack recipe-only policy (`kubejs/config/cooking_recipes.json`, `84_cooking_recipes.js`) is the active, narrower recipe-migration boundary; it does not qualify the dormant culinary policy. See `better-content-modpack/docs/implementation.md` §§ initial release flow and recipe-only Cooking policy, and `docs/design.md` §§ coherent cooking and deferred preservation. Source code and authored tests are not evidence that a capability shipped in the selected pack pair.
 
 ## Scope, acquisition and explicit gates
 
